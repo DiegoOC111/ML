@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "seconds": 423.3289999999979,
+  "cells": 57,
+  "code_cells": 33,
+  "errors": [],
+  "execution": "Todas las celdas en orden, proceso IPython limpio con backend inline",
+  "notebook_sha256": "711d2f68e453ad0a1378ca59e91d419b38bfff27fba14952c011a8768795ec03",
+  "warnings": 0,
+  "rubrica": {
+    "IE1": "Evidencia revisada, ubicación en README",
+    "IE2": "Evidencia revisada, ubicación en README",
+    "IE3": "Evidencia revisada, ubicación en README",
+    "IE4": "Evidencia revisada, ubicación en README",
+    "IE5": "Evidencia revisada, ubicación en README",
+    "IE6": "Evidencia revisada, ubicación en README",
+    "IE7": "Evidencia revisada, ubicación en README",
+    "IE8": "Evidencia revisada, ubicación en README",
+    "IE9": "Evidencia revisada, ubicación en README",
+    "IE10": "Evidencia revisada, ubicación en README",
+    "IE11": "Evidencia revisada, ubicación en README",
+    "IE12": "Evidencia revisada, ubicación en README"
+  },
+  "code_lines_before": 1808,
+  "code_lines_now": 1643
+}
