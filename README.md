@@ -1,12 +1,10 @@
 # Spotify Tracks · Examen final de Machine Learning
 
-**Integrantes:** Cristbal Salcedo, Diego Ortiz y Esteban Zenteno.  
-**Actualización:** 12 de diciembre de 2026.
-
-Este proyecto sigue el trabajo del semestre. Para el examen revisamos mejor qué aportan el balanceo,
-los parámetros y el umbral. Dejamos también los resultados que no mejoraron, porque son parte del análisis.
-El cuaderno mantiene el nombre [ML_EV3_SpotifyTracks.ipynb](ML_EV3_SpotifyTracks.ipynb), pero su contenido
-ya corresponde a esta revisión del examen. El código y sus resultados están dentro de ese archivo.
+**Integrantes:** 
+- Cristbal Salcedo
+- Diego Ortiz
+- Esteban Zenteno.  
+**Actualización:** 16 de diciembre de 2026.
 
 ## 1. Problema, objetivos y KPIs · Fase 1
 
